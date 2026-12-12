@@ -4,6 +4,8 @@ A [certified AWS Cloud Practitioner](https://www.credly.com/badges/93cb7411-4cd7
 
 [es](https://us-east-1.signin.aws/platform/d-9067642ac7/login?workflowStateHandle=062d8056-8c8a-4dd7-907f-166b665d343c) ma ghub-login gari baneko aws-builder-id aws.amazon.com{mail@t (signin by G sb@g rT1!) 3W!9} ma linked xa
 
+CLAUDE AND 127.0.0.1 MATRAI (LIGHTSAIL LE DHERAI MEMORY KHAANXA) OPEN GAR IN UBUNTU's CHROME 
+
 <img width="757" height="125" alt="image" src="https://github.com/user-attachments/assets/d24e1579-b1e0-4301-b20d-6cc7e33e4e15" />
 
 <img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/f21580fa-4867-49c2-bb7f-04b01cf7b031" />
