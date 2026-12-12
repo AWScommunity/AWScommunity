@@ -1,12 +1,15 @@
-<img width="551" height="411" alt="image" src="https://github.com/user-attachments/assets/811265fb-e848-4d70-a309-80982ba942da" />
-
 A [certified AWS Cloud Practitioner](https://www.credly.com/badges/93cb7411-4cd7-4c2e-ac74-8d1c1e338d3c) I am in GMT +5:45 Timezone. I use [Google Calendar](https://calendar.google.com/calendar/u/0?cid=c2JpYmVrMDg2QGdtYWlsLmNvbQ) and http://worldchatclock.com/
+
 - 📫 How to reach me: https://meet.google.com/stb-zjnv-ghe or if for mutual remote control of PC - anydesk: 67307251 
+
+[es](https://us-east-1.signin.aws/platform/d-9067642ac7/login?workflowStateHandle=062d8056-8c8a-4dd7-907f-166b665d343c) ma ghub-login gari baneko aws-builder-id aws.amazon.com{mail@t (signin by G sb@g rT1!) 3W!9} ma linked xa
+
+<img width="757" height="125" alt="image" src="https://github.com/user-attachments/assets/d24e1579-b1e0-4301-b20d-6cc7e33e4e15" />
 
 <img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/f21580fa-4867-49c2-bb7f-04b01cf7b031" />
 
 ---
-<img width="863" height="667" alt="image" src="https://github.com/user-attachments/assets/222e9910-2936-4395-b019-6e84bae8ecb5" />
+<img width="701" height="492" alt="image" src="https://github.com/user-attachments/assets/53508cd3-d88b-4830-aa5f-13e4b86c8939" />
 
 <img width="718" height="181" alt="image" src="https://github.com/user-attachments/assets/b3737db1-bd92-4665-8b17-ab0403f668f4" />
 
