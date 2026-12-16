@@ -6,9 +6,9 @@ A [certified AWS Cloud Practitioner](https://www.credly.com/badges/93cb7411-4cd7
 
 CLAUDE AND 127.0.0.1 MATRAI (LIGHTSAIL LE DHERAI MEMORY KHAANXA) OPEN GAR IN UBUNTU's CHROME 
 
-<img width="757" height="125" alt="image" src="https://github.com/user-attachments/assets/d24e1579-b1e0-4301-b20d-6cc7e33e4e15" />
+<img width="757" height="349" alt="image" src="https://github.com/user-attachments/assets/09aa159a-c7a5-4f45-b2ae-19b20effa89c" />
 
-<img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/f21580fa-4867-49c2-bb7f-04b01cf7b031" />
+<img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/68cde24a-cf0c-411b-909b-ba2d30b4b47a" />
 
 ---
 <img width="701" height="492" alt="image" src="https://github.com/user-attachments/assets/53508cd3-d88b-4830-aa5f-13e4b86c8939" />
