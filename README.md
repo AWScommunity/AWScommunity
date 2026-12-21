@@ -6,7 +6,7 @@ A [certified AWS Cloud Practitioner](https://www.credly.com/badges/93cb7411-4cd7
 
 CLAUDE AND 127.0.0.1 MATRAI (LIGHTSAIL LE DHERAI MEMORY KHAANXA) OPEN GAR IN UBUNTU's CHROME 
 
-<img width="757" height="349" alt="image" src="https://github.com/user-attachments/assets/745d5c68-9639-4245-be1b-edb85bca7829" />
+<img width="757" height="939" alt="image" src="https://github.com/user-attachments/assets/847b9406-1809-49f3-89dc-fdaf53fee654" />
 
 <img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/006426ef-8fdb-4885-a19b-e89538115fc9" />
 
@@ -19,6 +19,12 @@ CLAUDE AND 127.0.0.1 MATRAI (LIGHTSAIL LE DHERAI MEMORY KHAANXA) OPEN GAR IN UBU
 
 aws docu url lingo: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide
 
+---
+<img width="332" height="318" alt="image" src="https://github.com/user-attachments/assets/12e6d02e-0e7d-4806-87c0-e2edffb9b30e" />
+
+[OrigPostOfAboveImg](https://www.linkedin.com/posts/anetrebskii_gitops-devops-softwareengineering-share-7439932139221000192-GjTj/)
+
+---
 ![image](https://github.com/user-attachments/assets/8cc38ae1-209f-40e7-afb7-5244860490fc)
 
 ---
@@ -28,10 +34,7 @@ aws docu url lingo: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide
 ![vitalik](https://github.com/AWScommunity/AWScommunity/assets/109033173/f404c234-ca0e-4b03-8deb-4dd1da276c25)
 
 <img width="832" height="420" alt="image" src="https://github.com/user-attachments/assets/55fb52b2-727b-400a-8c21-6ca0bb05b6a5" />
-
---- 
-<img width="501" height="363" alt="image" src="https://github.com/user-attachments/assets/cc07dab3-c634-4e27-b09f-5956ab56328f" />
-            
+          
 ---
 <img width="636" height="434" alt="image" src="https://github.com/user-attachments/assets/a07e71b9-b239-4ea0-aa70-2504a71e30cc" />
 
@@ -42,18 +45,8 @@ b) UNIX dinosaur le --option=file garxa vane linux le -o file garxe, tara --vers
 c) linux ra aru ko exact haina --help garera dekhini instructive cmdLingo ma: [] jasto, rm [FILE]... meaning remove can accept one file, two files, or a whole list of multiple files at once.
 
 ---
-|**I am Markdown** | *Click* ~~pen~~ pencil icon in this README in new tab|
-|  --------------------|---------------------------------------------------------------|
-|to see `whats written to produce this effect` | & more of other markdowns effect in this README|
-| In case of numbering & bulleting style markdown|                        |
-|1. numbered                                                         |                      |
-|2. if just Enter, numbering will simply populate to 2 |                  |
-|double enter to destroy it. same with - |                    |
-|`Markdowns are supported in` | `not only this README, but also in wikis, gist, issue, PR comments etc` |
-| `to find out where its supported` | simply look if `M!` symbol exists at bottom right corner |
-| just ignore 100  other fancy BS markdowns | I DONT need it |
-| tiny enter, tab can have drastic | effect on markdown, take care |
-
+`Markdowns are supported in not only this README, but also in wikis, gist, issue, PR comments etc` 
+`to find out where its supported ; simply look if `M!` symbol exists at bottom right corner`
 - [ ] for todos not completed
 - [X] for todos completed 
 
@@ -62,10 +55,6 @@ Below JS is syntax highlighted. find how, simply clicking edit.
 // just to show how this cmd copy pastable block is generated in ghub. Rclick to find.
 ```
 ---
-<img width="332" height="318" alt="image" src="https://github.com/user-attachments/assets/12e6d02e-0e7d-4806-87c0-e2edffb9b30e" />
-
-[OrigPostOfAboveImg](https://www.linkedin.com/posts/anetrebskii_gitops-devops-softwareengineering-share-7439932139221000192-GjTj/)
-
 <img width="596" height="322" alt="image" src="https://github.com/user-attachments/assets/83c0661a-3bff-4551-a057-d3e32479858f" />
 
 ---
