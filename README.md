@@ -6,16 +6,16 @@ A [certified AWS Cloud Practitioner](https://www.credly.com/badges/93cb7411-4cd7
 
 CLAUDE AND 127.0.0.1 MATRAI (LIGHTSAIL LE DHERAI MEMORY KHAANXA) OPEN GAR IN UBUNTU's CHROME 
 
-<img width="757" height="884" alt="image" src="https://github.com/user-attachments/assets/c845b954-2085-4aca-9671-ff90c51c0494" />
+1. <img width="759" height="377" alt="image" src="https://github.com/user-attachments/assets/6b67cc6d-51e5-4c89-9312-740020f55bf9" />
 
-<img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/006426ef-8fdb-4885-a19b-e89538115fc9" />
+2. <img width="861" height="1065" alt="image" src="https://github.com/user-attachments/assets/718c3d6d-c54b-4b94-b4b4-fb377d56f302" />
 
 ---
-<img width="701" height="492" alt="image" src="https://github.com/user-attachments/assets/53508cd3-d88b-4830-aa5f-13e4b86c8939" />
+3. <img width="987" height="1128" alt="image" src="https://github.com/user-attachments/assets/006426ef-8fdb-4885-a19b-e89538115fc9" />
 
-<img width="718" height="181" alt="image" src="https://github.com/user-attachments/assets/b3737db1-bd92-4665-8b17-ab0403f668f4" />
+4. <img width="718" height="181" alt="image" src="https://github.com/user-attachments/assets/b3737db1-bd92-4665-8b17-ab0403f668f4" />
 
-<img width="807" height="799" alt="image" src="https://github.com/user-attachments/assets/2670ce86-932a-48bb-b13d-778000176c29" />
+5. <img width="807" height="799" alt="image" src="https://github.com/user-attachments/assets/2670ce86-932a-48bb-b13d-778000176c29" />
 
 aws docu url lingo: http://docs.aws.amazon.com/AWSEC2/latest/UserGuide
 
