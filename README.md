@@ -8,6 +8,8 @@ CLAUDE AND 127.0.0.1 MATRAI (LIGHTSAIL LE DHERAI MEMORY KHAANXA) OPEN GAR IN UBU
 
 1. <img width="759" height="377" alt="image" src="https://github.com/user-attachments/assets/6b67cc6d-51e5-4c89-9312-740020f55bf9" />
 
+cd /home/ubuntu/Agriii && .venv/bin/python manage.py fetchfromwebsi GAR in ~ path, TYO PRICE-LIST TANNA. cron XOD DE
+
 2. <img width="861" height="1065" alt="image" src="https://github.com/user-attachments/assets/718c3d6d-c54b-4b94-b4b4-fb377d56f302" />
 
 ---
